@@ -1,0 +1,290 @@
+{
+  "checkpoint": "Qwen2.5-1.5B-Instruct",
+  "artifact_bytes": 3098956792,
+  "archive_bytes": 3098956584,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "device": "cuda",
+  "verified_generation": {
+    "answer": "42",
+    "seconds": 32.22901330000059
+  },
+  "signature_policy_median_ms": 0.0513,
+  "signature_policy_trials": 100,
+  "full_verification_median_s": 2.3306447,
+  "results": {
+    "normal_full_checkpoint": [
+      {
+        "outcome": "accepted",
+        "seconds": 2.3306447
+      },
+      {
+        "outcome": "accepted",
+        "seconds": 2.3162943
+      },
+      {
+        "outcome": "accepted",
+        "seconds": 2.3478668
+      },
+      {
+        "outcome": "accepted",
+        "seconds": 2.3286371
+      },
+      {
+        "outcome": "accepted",
+        "seconds": 2.3525397
+      }
+    ],
+    "modified_ciphertext": [
+      {
+        "outcome": "authentication_failed",
+        "seconds": 2.3741509
+      },
+      {
+        "outcome": "authentication_failed",
+        "seconds": 2.3307125
+      },
+      {
+        "outcome": "authentication_failed",
+        "seconds": 2.333776
+      }
+    ],
+    "modified_tag": [
+      {
+        "outcome": "authentication_failed",
+        "seconds": 2.3452261
+      }
+    ],
+    "modified_signature": [
+      {
+        "outcome": "invalid_signature",
+        "seconds": 0.0031818
+      }
+    ],
+    "other_publisher_key": [
+      {
+        "outcome": "invalid_signature",
+        "seconds": 0.0002347
+      }
+    ],
+    "authenticated_rollback": [
+      {
+        "outcome": "rollback",
+        "seconds": 0.000192
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001586
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.000148
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001411
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001374
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001373
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001364
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001368
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001354
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001854
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001476
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001386
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001374
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001382
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001365
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001346
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001359
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001368
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001419
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001365
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001402
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001373
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001357
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.000143
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001394
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001357
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001523
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001383
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001332
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001322
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001324
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001333
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001328
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001324
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001337
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001326
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001329
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001335
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001396
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001379
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001333
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001432
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001393
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.000137
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001338
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.000133
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.000133
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001351
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001322
+      },
+      {
+        "outcome": "rollback",
+        "seconds": 0.0001315
+      }
+    ],
+    "replacement_hash_signed_by_wrong_key": [
+      {
+        "outcome": "invalid_signature",
+        "seconds": 0.0036
+      }
+    ],
+    "wrong_decryption_key": [
+      {
+        "outcome": "authentication_failed",
+        "seconds": 2.3320935
+      }
+    ],
+    "truncated_package": [
+      {
+        "outcome": "size_mismatch",
+        "seconds": 0.0044477
+      }
+    ]
+  }
+}
